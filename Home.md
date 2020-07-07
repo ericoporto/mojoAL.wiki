@@ -20,4 +20,7 @@ Then do the syncing
     cd mojoAL
     git remote add upstream hg::https://hg.icculus.org/icculus/mojoAL/
     git fetch upstream
+    git rebase upstream/branches/default
     git push origin default
+
+There may be something wrong above but I will discover eventually.
