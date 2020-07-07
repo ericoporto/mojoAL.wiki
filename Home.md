@@ -14,7 +14,7 @@ Then needs the hg git bridge
 
 Assuming `~/bin/` is on `PATH`.
 
-Then do the syncing
+Then do the syncing with the main branch (`default`)
 
     git clone git@github.com:ericoporto/mojoAL.git
     cd mojoAL
